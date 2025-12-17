@@ -22,7 +22,9 @@ export default function App() {
         <Route path="/schedule" element={<Schedule />} />
         <Route path="/rules" element={<Rules />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="*" element={<Home />} />
       </Routes>
+
     </BrowserRouter>
   );
 }
